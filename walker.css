@@ -10,9 +10,7 @@
 @define-color success #7CA348;
 @define-color success-alt #85DCC0;
 
-window,
-#window,
-#box {
+.box-wrapper {
   background-color: @background;
   color: @foreground;
   border: 1px solid alpha(@border, 0.6);
